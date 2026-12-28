@@ -19,32 +19,30 @@
       <form>
         <div class="amount">
           <p>Enter Amount</p>
-          <input value="1" type="text" inputmode="decimal" aria-label="Enter amount" />
+          <input value="1" type="text" />
         </div>
         <div class="dropdown">
           <div class="from">
             <p>From</p>
             <div class="select-container">
-              <img src="https://flagsapi.com/US/flat/64.png" alt="From currency flag" />
-              <select name="from" aria-label="From currency"></select>
+              <img src="https://flagsapi.com/US/flat/64.png" />
+              <select name="from"></select>
             </div>
           </div>
-          <button type="button" class="swap-btn" aria-label="Swap currencies" title="Swap currencies">
-            <i class="fa-solid fa-arrow-right-arrow-left"></i>
-          </button>
+          <i class="fa-solid fa-arrow-right-arrow-left"></i>
           <div class="to">
             <p>To</p>
             <div class="select-container">
-              <img src="https://flagsapi.com/IN/flat/64.png" alt="To currency flag" />
-              <select name="to" aria-label="To currency"></select>
+              <img src="https://flagsapi.com/IN/flat/64.png" />
+              <select name="to"></select>
             </div>
           </div>
         </div>
-        <div class="msg" aria-live="polite">Loading exchange rate...</div>
-        <button type="submit">Get Exchange Rate</button>
+        <div class="msg">1USD = 80INR</div>
+        <button>Get Exchange Rate</button>
       </form>
     </div>
-    <script src="code.js"></script>
+    <script src="codes.js"></script>
     <script src="app.js"></script>
   </body>
 </html>
